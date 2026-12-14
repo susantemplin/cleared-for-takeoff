@@ -1,0 +1,128 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Join the Test Crew – Cleared for Takeoff</title>
+<meta name="description" content="Help test Cleared for Takeoff, the airline interview coach built by a gate agent at Phoenix Sky Harbor.">
+<meta property="og:title" content="Join the Cleared for Takeoff Test Crew"><meta property="og:image" content="https://clearedfortakeoffapp.com/og-image.png">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--deep:#0b1626;--navy:#14304F;--card:rgba(22,38,58,.9);--fg:#F2F6FB;--muted:#A9B8C9;--line:#2A3D55;--yellow:#F2B90C;--sky:#6FA6D6;--green:#4DB27B}
+*{box-sizing:border-box}
+html{background:var(--deep)}
+body{margin:0;min-height:100vh;color:var(--fg);font:17px/1.5 Barlow,system-ui,sans-serif;overflow-x:hidden;
+  background:radial-gradient(120% 55% at 50% 0%,#24507f 0%,#14304F 45%,var(--deep) 100%)}
+/* runway centre-line dashes down the page */
+body:before{content:"";position:fixed;left:50%;top:0;bottom:0;width:6px;margin-left:-3px;pointer-events:none;opacity:.07;
+  background:repeating-linear-gradient(180deg,#fff 0 44px,transparent 44px 88px)}
+main{position:relative;max-width:460px;margin:0 auto;padding:28px 16px calc(40px + env(safe-area-inset-bottom))}
+.hero{text-align:center}
+.logo{width:120px;height:120px;border-radius:28px;border:4px solid var(--yellow);box-shadow:0 0 0 6px rgba(242,185,12,.18),0 14px 30px rgba(0,0,0,.45);display:block;margin:4px auto 14px;object-fit:cover}
+.tag{display:inline-block;font:700 14px 'Barlow Condensed',sans-serif;letter-spacing:.14em;color:var(--deep);background:var(--yellow);padding:3px 12px;border-radius:6px}
+h1{font:700 44px/1 'Barlow Condensed',sans-serif;margin:12px 0 4px;letter-spacing:.01em;text-transform:uppercase}
+h1 span{display:block;color:var(--yellow);font-size:30px;letter-spacing:.06em}
+.sub{color:var(--muted);margin:10px 6px 18px}
+.card{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--yellow);border-radius:18px;padding:18px;box-shadow:0 12px 30px rgba(0,0,0,.35)}
+label.q{display:block;font-weight:700;margin:14px 0 6px}
+label.q small{font-weight:500;color:var(--muted)}
+input[type=text],input[type=email],input[type=tel]{width:100%;font:17px Barlow,sans-serif;color:#fff;background:var(--deep);border:2px solid var(--line);border-radius:12px;padding:13px 14px;outline:none}
+input:focus{border-color:var(--sky);box-shadow:0 0 0 3px rgba(111,166,214,.25)}
+.already{display:flex;gap:12px;align-items:center;margin:16px 0 4px;padding:14px;border-radius:14px;border:2px dashed var(--yellow);background:rgba(242,185,12,.08);cursor:pointer}
+.already input{width:28px;height:28px;accent-color:var(--yellow);flex:none;margin:0}
+.already b{display:block}.already small{color:var(--muted)}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pick label{position:relative;display:flex;align-items:center;justify-content:center;gap:8px;padding:12px;border-radius:12px;border:2px solid var(--line);background:var(--deep);font-weight:700;cursor:pointer}
+.pick input{position:absolute;opacity:0;pointer-events:none}
+.pick label:has(input:checked){border-color:var(--yellow);background:rgba(242,185,12,.14)}
+.pick label:has(input:focus-visible){outline:3px solid var(--sky)}
+.note{font-size:15px;background:rgba(111,166,214,.14);border-left:4px solid var(--sky);border-radius:8px;padding:10px 12px;margin:10px 0 0}
+.hp{position:absolute;left:-9999px}
+button{width:100%;margin-top:20px;font:700 25px 'Barlow Condensed',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--deep);background:var(--yellow);
+  border:none;border-radius:14px;padding:14px;box-shadow:0 5px 0 #9a7400,0 10px 20px rgba(0,0,0,.35);cursor:pointer}
+button:active{transform:translateY(3px);box-shadow:0 2px 0 #9a7400}
+button:disabled{opacity:.6}
+.err{color:#ffb4a8;font-weight:700;min-height:1.2em;margin:10px 0 0;text-align:center}
+.done{text-align:center}
+.done h2{font:700 36px/1.05 'Barlow Condensed',sans-serif;text-transform:uppercase;color:var(--yellow);margin:4px 0 6px}
+.steps{text-align:left;counter-reset:s;list-style:none;padding:0;margin:14px 0 0}
+.steps li{counter-increment:s;position:relative;padding:10px 0 10px 50px;color:var(--muted)}
+.steps li b{color:var(--fg)}
+.steps li:before{content:counter(s);position:absolute;left:0;top:8px;width:36px;height:36px;border-radius:8px;background:var(--yellow);color:var(--deep);font:700 22px/36px 'Barlow Condensed',sans-serif;text-align:center}
+.steps a{color:var(--yellow);font-weight:700;word-break:break-word}
+.foot{text-align:center;color:var(--muted);font-size:13px;margin-top:22px}
+.foot a{color:var(--yellow)}
+[hidden]{display:none!important}
+</style></head><body><main>
+<div class="hero">
+  <img class="logo" src="/icon-512.png" alt="Cleared for Takeoff runway logo">
+  <span class="tag">BETA CREW WANTED · PHX</span>
+  <h1>Cleared for Takeoff<span>Join the Test Crew</span></h1>
+  <p class="sub">Airline interview practice with AI feedback on your answers, built by a gate agent right here at Sky Harbor. Help me get it onto Google Play! 💙</p>
+</div>
+
+<form class="card" id="f" novalidate>
+  <label class="q" for="name">Your name</label>
+  <input type="text" id="name" name="name" autocomplete="name" maxlength="60" required>
+
+  <label class="already" for="existing">
+    <input type="checkbox" id="existing" name="existing">
+    <span><b>I'm already one of Susan's testers</b><small>Tested for me before? Check this and skip the rest. I already have your info.</small></span>
+  </label>
+
+  <div id="more">
+    <label class="q" for="gmail">Email on your phone's Play Store <small>(the one signed in on your phone. Gmail, Yahoo, any kind works)</small></label>
+    <input type="email" id="gmail" name="gmail" autocomplete="email" inputmode="email" autocapitalize="none" maxlength="120" placeholder="you@example.com">
+
+    <label class="q">What phone do you have?</label>
+    <div class="pick">
+      <label><input type="radio" name="device" value="android">🤖 Android</label>
+      <label><input type="radio" name="device" value="iphone">🍎 iPhone</label>
+    </div>
+    <p class="note" id="iphoneNote" hidden>It's already on the App Store! Search <b>Takeoff Airline Interview Prep</b>. Sign up anyway and I'll text you the link.</p>
+
+    <label class="q" for="phone">Cell number <small>(optional, so I can text you the link)</small></label>
+    <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" maxlength="30">
+  </div>
+  <p class="note" id="alreadyNote" hidden>Thank you for testing again! Just tap the button and you're on the list.</p>
+
+  <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <button type="submit" id="go">Sign me up</button>
+  <p class="err" id="err" role="alert"></p>
+</form>
+
+<div class="card done" id="done" hidden>
+  <img class="logo" src="/icon-512.png" alt="" style="width:90px;height:90px;border-radius:22px">
+  <h2>You're on the crew!</h2>
+  <p class="sub" id="doneSub" style="margin:0">Here's what happens next:</p>
+  <ol class="steps" id="steps">
+    <li><b>I add you to the tester list</b> on Google Play. Give me a day, I'll text you.</li>
+    <li><b>Tap "Become a tester"</b> on this page (open it on your Android phone):<br><a href="https://play.google.com/apps/testing/com.clearedfortakeoff.app" rel="noopener">play.google.com/apps/testing/com.clearedfortakeoff.app</a></li>
+    <li><b>Install Cleared for Takeoff</b> from the Play Store and keep it on your phone until I say we're approved.</li>
+    <li><b>Answer one interview question a day</b> for 14 days. Google checks that testers really use the app!</li>
+  </ol>
+</div>
+
+<p class="foot">Built by a gate agent at PHX · <a href="/privacy.html">Privacy</a><br>Your info is only used to add you to the test. Never shared.</p>
+</main>
+<script>
+const API='https://derbydivashowdown.com/api/testers';
+const $=id=>document.getElementById(id),f=$('f');
+function sync(){const ex=$('existing').checked;$('more').hidden=ex;$('alreadyNote').hidden=!ex;
+  const d=f.querySelector('input[name=device]:checked');$('iphoneNote').hidden=!(d&&d.value==='iphone')}
+f.addEventListener('change',sync);sync();
+f.addEventListener('submit',async e=>{e.preventDefault();$('err').textContent='';
+  const ex=$('existing').checked,name=$('name').value.trim(),gmail=$('gmail').value.trim(),d=f.querySelector('input[name=device]:checked');
+  if(name.length<2){$('err').textContent='Please type your name.';$('name').focus();return}
+  if(!ex){if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(gmail)){$('err').textContent='Please type the email your Play Store uses.';$('gmail').focus();return}
+    if(!d){$('err').textContent='Please pick Android or iPhone.';return}}
+  $('go').disabled=true;$('go').textContent='Signing you up...';
+  try{const r=await fetch(API,{method:'POST',headers:{'content-type':'text/plain'},
+      body:JSON.stringify({app:'cft',name,existing:ex,gmail,phone:$('phone').value,device:d?d.value:'',website:f.website.value})});
+    const j=await r.json().catch(()=>({}));if(!r.ok||!j.ok)throw new Error(j.error||'x');
+    f.hidden=true;$('done').hidden=false;
+    if(ex){$('steps').hidden=true;$('doneSub').textContent="Thanks for coming back! Keep the app on your phone and answer one question a day for 14 days. Watch for my text!";}
+    if(!ex&&d&&d.value==='iphone'){$('steps').hidden=true;$('doneSub').textContent="Thank you! Search \"Takeoff Airline Interview Prep\" in the App Store, practice a few questions, and tell me what you think. I'll text you too!"}
+    window.scrollTo({top:0,behavior:'smooth'});
+  }catch(err){$('err').textContent="That didn't go through. Check your signal and try again.";$('go').disabled=false;$('go').textContent='Sign me up'}});
+</script>
+</body></html>
